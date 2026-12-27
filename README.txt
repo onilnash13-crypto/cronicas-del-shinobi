@@ -1,32 +1,9 @@
-CRÓNICAS DEL SHINOBI — PROTOTIPO V1.1
+CRÓNICAS DEL SHINOBI — CAMPAÑA 1.1
 
-CONTENIDO
-- RPG 3D de navegador móvil con cámara en tercera persona.
-- Controles táctiles: joystick, ataque, jutsu, salto y dash.
-- Creador: nombre, sexo, tono de piel, peinado, color de pelo, ojos, ropa, pantalón, banda, especialidad, aldea y accesorios (algunas opciones son todavía cosméticas/básicas).
-- Zona inicial, instructor, pergamino, objetivo de entrenamiento, EXP, niveles, Ryo y guardado local.
-- PWA básica y configuración inicial de Capacitor.
+Primera campaña de Kai Ichime, estructurada en ocho capítulos: El comienzo, La academia, El pergamino, Emboscada, Ojo Halcón, Prueba de equipo, Examen preliminar y Combate final.
 
-PROBAR AHORA
-1. Descomprime la carpeta.
-2. Sirve la carpeta mediante un servidor HTTP local o estático (no abras index.html como file://, porque usa módulos ES).
-3. Abre la dirección en Chrome Android. Mantén el teléfono en horizontal.
-4. Para instalar como PWA, abre el menú de Chrome y usa "Instalar aplicación" o "Añadir a pantalla de inicio" cuando esté disponible.
+Incluye movimiento táctil, salto, ataque, jutsu, Ojo Halcón temporal, enemigos con persecución y ataque, rivales con resistencia superior, escenarios ilustrados, diálogo, objetivos, experiencia, niveles, Ryo, pociones, tienda, inventario y guardado local. Los recursos gráficos están dentro de assets; no se necesita CDN para cargar el arte.
 
-IMPORTANTE
-- Esta entrega NO es todavía un APK nativo.
-- Three.js se carga desde jsDelivr, por lo que la primera ejecución requiere Internet.
-- El service worker almacena el shell de la aplicación; no descarga Three.js para uso completamente offline.
-- El guardado se almacena en localStorage del navegador/dispositivo.
-- Se corrigió un error de sintaxis JavaScript que impedía iniciar el prototipo anterior.
+Limitación de esta edición: es una campaña inicial de alcance móvil con fondos reutilizados y personajes secundarios representados de forma sencilla. No equivale al acabado de un juego AAA ni contiene escenas cinematográficas completas o animación esquelética.
 
-COMPILAR APK (requiere entorno externo con Internet, Android SDK, JDK y Gradle)
-1. Instalar Node.js LTS y Android Studio con Android SDK.
-2. En esta carpeta ejecutar: npm install
-3. Instalar Capacitor: npm install @capacitor/core @capacitor/cli @capacitor/android
-4. Ejecutar: npx cap add android
-5. Ejecutar: npx cap sync android
-6. Ejecutar: npx cap open android
-7. En Android Studio: Build > Build Bundle(s) / APK(s) > Build APK(s).
-
-El entorno de generación usado para esta entrega no tiene Android SDK/Gradle ni acceso a Internet para descargarlos; por eso no se ha podido producir un APK firmado/instalable aquí.
+Compilación: el workflow de GitHub Actions prepara www, instala Capacitor, genera el proyecto Android y compila app-debug.apk.
