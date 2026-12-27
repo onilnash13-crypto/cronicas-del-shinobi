@@ -1,7 +1,7 @@
 {
   "appId": "com.cronicas.shinobi",
   "appName": "Crónicas del Shinobi",
-  "webDir": ".",
+    "webDir": "www",
   "bundledWebRuntime": false,
   "server": { "androidScheme": "https" }
 }
